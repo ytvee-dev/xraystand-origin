@@ -168,12 +168,12 @@
 }
 
 .nvp-equipment-tooltip-left {
-    left: 50%;
+    left: 10%;
     transform: translate(calc(-100% - 1rem), -50%);
 }
 
 .nvp-equipment-tooltip-right {
-    left: 50%;
+    left: 90%;
     transform: translate(1rem, -50%);
 }
 
