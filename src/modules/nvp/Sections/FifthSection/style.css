@@ -317,7 +317,7 @@
     }
 
     .nvp-equipment-soldier-map {
-        width: 145%;
+        width: 102%;
         height: 90%;
         display: block;
         position: absolute;
@@ -381,6 +381,14 @@
     .nvp-equipment-soldier {
         width: min(100%, 19rem);
     }
+
+	.nvp-equipment-soldier:not(:has(.nvp-equipment-tooltip)) {
+		padding-bottom: 50px;
+	}
+
+	.nvp-equipment-soldier-img {
+    	filter: drop-shadow(0 0 1.2rem rgba(0, 0, 0, 0.2));
+	}
 
     .nvp-equipment-soldier-visual {
         height: 28rem;
